@@ -1,3 +1,5 @@
+<img src="photo.jpg" align="right" width="170" alt="Naresh Bashaboina">
+
 # Hi, I'm Naresh Bashaboina
 
 **Embedded firmware engineer** with an M.S. in Computer Engineering from George Mason University (2026) and over 2 years of firmware experience at L&T Technology Services. I'm looking for firmware and embedded engineering roles.
