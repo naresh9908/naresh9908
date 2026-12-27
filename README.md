@@ -4,7 +4,7 @@
 
 **Embedded firmware engineer** with an M.S. in Computer Engineering from George Mason University (2026) and over 2 years of firmware experience at L&T Technology Services. I'm looking for firmware and embedded engineering roles.
 
-[Portfolio](https://naresh9908.github.io) · [LinkedIn](https://www.linkedin.com/in/nareshbashaboina/) · [Resume](https://naresh9908.github.io/resume.pdf) · [Email](mailto:nbashabo19@gmail.com)
+[Portfolio](https://naresh9908.github.io) · [LinkedIn](https://www.linkedin.com/in/nareshbashaboina/) · [Resume](https://naresh9908.github.io/resume.pdf) · [Email](mailto:nbashaboina19@gmail.com)
 
 ## Skills
 
